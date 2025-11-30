@@ -1,0 +1,156 @@
+<ENTRY>
+{
+ "thisFile": "C:/Users\\visitor\\Downloads\\hcb_controller\\hcb_controller\\hcb_controller.hlsrun_csim_summary",
+ "connectId": "",
+ "serverToken": "",
+ "timestamp": "0"
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_CmdStep",
+ "dateTimestamp": "11/29/25 03:10:58",
+ "timestampMillis": "1764366058511",
+ "buildStep": {
+  "cmdId": "28c33a46-177c-4776-92ef-0be082262448",
+  "name": "vitis-run",
+  "logFile": "C:/Users\\visitor\\Downloads\\hcb_controller\\hcb_controller\\logs\\hcb_controller.steps.log",
+  "commandLine": "C:/Users/visitor/Downloads/2025.1/Vitis/bin/unwrapped/win64.o/vitis-run.exe  --mode hls --csim --config C:\\Users\\visitor\\Downloads\\hcb_controller\\hls_config.cfg --work_dir hcb_controller ",
+  "args": [
+   "--mode",
+   "hls",
+   "--csim",
+   "--config",
+   "C:\\Users\\visitor\\Downloads\\hcb_controller\\hls_config.cfg",
+   "--work_dir",
+   "hcb_controller"
+  ],
+  "iniFiles": [],
+  "cwd": "C:\\Users\\visitor\\Downloads\\hcb_controller"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "11/29/25 03:10:58",
+ "timestampMillis": "1764366058512",
+ "status": {
+  "cmdId": "28c33a46-177c-4776-92ef-0be082262448",
+  "state": "CS_RUNNING"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_FlowMetaData",
+ "dateTimestamp": "11/29/25 03:11:10",
+ "timestampMillis": "1764366070478",
+ "buildSummary": {
+  "hardwarePlatform": "",
+  "hardwareDsa": "",
+  "platformDirectory": "",
+  "runtime": "",
+  "systemConfig": "",
+  "flow": "BF_RUN",
+  "target": "TT_HLS_C_SIM",
+  "kernels": [
+   {
+    "base": {
+     "type": "KERNEL",
+     "name": "",
+     "file": "",
+     "reports": [],
+     "uuid": ""
+    },
+    "sources": [
+     "C:/Users\\visitor\\Downloads\\hcb_controller\\hcbcontroler.cpp"
+    ],
+    "psSources": [],
+    "cuNames": [],
+    "type": "HLS",
+    "frequency": 0,
+    "freqUnits": ""
+   }
+  ],
+  "toolVersion": "2025.1"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_SubCmdStep",
+ "dateTimestamp": "11/29/25 03:11:10",
+ "timestampMillis": "1764366070480",
+ "buildStep": {
+  "cmdId": "ff67a8f5-0628-4a0a-9470-b3822d48df36",
+  "name": "",
+  "logFile": "C:/Users\\visitor\\Downloads\\hcb_controller\\hcb_controller\\hls\\hls.log",
+  "commandLine": "",
+  "args": [],
+  "iniFiles": [],
+  "cwd": "C:\\Users\\visitor\\Downloads\\hcb_controller"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "11/29/25 03:11:10",
+ "timestampMillis": "1764366070481",
+ "status": {
+  "cmdId": "ff67a8f5-0628-4a0a-9470-b3822d48df36",
+  "state": "CS_RUNNING"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "11/29/25 03:11:15",
+ "timestampMillis": "1764366075844",
+ "status": {
+  "cmdId": "ff67a8f5-0628-4a0a-9470-b3822d48df36",
+  "state": "CS_PASSED"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "11/29/25 03:11:16",
+ "timestampMillis": "1764366076414",
+ "status": {
+  "cmdId": "28c33a46-177c-4776-92ef-0be082262448",
+  "state": "CS_PASSED"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "11/29/25 03:11:16",
+ "timestampMillis": "1764366076416",
+ "report": {
+  "path": "",
+  "name": "",
+  "fileType": "HTML",
+  "reportType": "GLOBAL_RULECHECK_GUIDANCE",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "11/29/25 03:11:16",
+ "timestampMillis": "1764366076416",
+ "report": {
+  "path": "",
+  "name": "",
+  "fileType": "BINARY_PROTOBUF",
+  "reportType": "GLOBAL_RULECHECK_GUIDANCE",
+  "cmdId": ""
+ }
+}
+</ENTRY>
