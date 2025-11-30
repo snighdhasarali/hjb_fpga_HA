@@ -1,4 +1,6 @@
 # hjb_fpgaHCB Controller – Vitis HLS Project
+<img width="1920" height="1080" alt="Screenshot (538)" src="https://github.com/user-attachments/assets/565ea660-7229-4d5d-85c1-ed58e546b437" />
+
 
 This repository contains the implementation of a custom HCB Controller block designed and synthesized using AMD Vitis HLS 2025.1. The controller is implemented in C/C++ and exported as a reusable IP core for integration into Vivado block designs.
 
